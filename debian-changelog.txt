@@ -1,3 +1,9 @@
+mdvl-meta-mincli (1.0.1) stable; urgency=medium
+
+  * Fix superflous newline.
+
+ -- Linux-Fan, Ma_Sys.ma <Ma_Sys.ma@web.de>  Sat, 21 Mar 2020 23:44:30 +0100
+
 mdvl-meta-mincli (1.0.0) stable; urgency=medium
 
   * Package created with MDPC 2

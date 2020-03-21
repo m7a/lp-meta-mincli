@@ -17,8 +17,7 @@
 	atool, isc-dhcp-client, anacron, fossil, localepurge, aufs-tools,
 	powertop, cryptsetup, ntp, arp-scan, cmatrix, ncdu, dhex, traceroute,
 	dnsutils, telnet, ftp, tty-clock, f3, inxi, librsvg2-bin, iproute2,
-	iputils-ping | inetutils-ping, mdvl-syssheet
-</property>
+	iputils-ping | inetutils-ping, mdvl-syssheet</property>
 <property name="mdpc.descrs"
 	>MDVL minimal CLI installation</property>
 <property name="mdpc.descrl">
