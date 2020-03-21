@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project default="build">
+
+<!-- METAPACKGAGE FIXED CONF -->
+<property name="masysma.target"    value="_"/>
+<property name="mdpc.section"      value="metapackages"/>
+<property name="mdpc.arch"         value="all"/>
+<property name="mdpc.file.install" value=""/>
+
+<!-- METAPACKGAGE SPECIFIC DETAILS -->
+<property name="mdpc.name" value="mdvl-meta-mincli"/>
+<property name="mdpc.depends"
+	>mdvl-meta-always, kpartx, lsyncd, htop, vim, vifm, aptitude,
+	vim-runtime, exfat-utils, dosfstools, hdparm, atop, wodim, xfsprogs,
+	tmux, hwloc, tcpdump, sshfs, fuse, etherwake, mdadm, lm-sensors,
+	dmidecode, imagemagick, nfs-common, udftools, qrencode, pdf2svg,
+	atool, isc-dhcp-client, anacron, fossil, localepurge, aufs-tools,
+	powertop, cryptsetup, ntp, arp-scan, cmatrix, ncdu, dhex, traceroute,
+	dnsutils, telnet, ftp, tty-clock, f3, inxi, librsvg2-bin, iproute2,
+	iputils-ping | inetutils-ping, mdvl-syssheet
+</property>
+<property name="mdpc.descrs"
+	>MDVL minimal CLI installation</property>
+<property name="mdpc.descrl">
+ This package provides an MDVL installation suitable for commandline-only
+ usage. This is intersting for minimal interactive Docker containers or
+ server installations.
+</property>
+
+<!-- CI INTEGRATION -->
+<target name="package_triggered" depends="package">
+	<property name="masysma.ci.trigger" value="newver"/>
+</target>
+
+<!-- CONST TPL IMPORT -->
+<property environment="env"/>
+<condition property="masysma.internal.includepath.rel" value="${env.MDVL_CI_PHOENIX_ROOT}" else=".."><isset property="env.MDVL_CI_PHOENIX_ROOT"/></condition>
+<property name="masysma.internal.includepath" location="${masysma.internal.includepath.rel}"/>
+<property name="masysma.internal.loadpath" value="${masysma.internal.includepath}/co-build/ant-build-template.xml"/>
+<condition property="masysma.internal.load" value="file://${masysma.internal.loadpath}" else="https://raw.githubusercontent.com/m7a/co-build/master/ant-build-template.xml"><resourceexists><file file="${masysma.internal.loadpath}"/></resourceexists></condition>
+<import><url url="${masysma.internal.load}"/></import>
+
+</project>
