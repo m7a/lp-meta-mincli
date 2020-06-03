@@ -1,3 +1,9 @@
+mdvl-meta-mincli (1.0.2) stable; urgency=medium
+
+  * Add dependency on sc-im.
+
+ -- Linux-Fan, Ma_Sys.ma <Ma_Sys.ma@web.de>  Thu, 04 Jun 2020 00:00:11 +0200
+
 mdvl-meta-mincli (1.0.1) stable; urgency=medium
 
   * Fix superflous newline.
