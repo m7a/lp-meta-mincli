@@ -1,3 +1,9 @@
+mdvl-meta-mincli (1.0.3) stable; urgency=medium
+
+  * Add dependency on mdvl-conf-cli.
+
+ -- Linux-Fan, Ma_Sys.ma <Ma_Sys.ma@web.de>  Fri, 21 Aug 2020 02:25:47 +0200
+
 mdvl-meta-mincli (1.0.2) stable; urgency=medium
 
   * Add dependency on sc-im.
