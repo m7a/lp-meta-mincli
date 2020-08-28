@@ -1,3 +1,9 @@
+mdvl-meta-mincli (1.0.5) stable; urgency=medium
+
+  * Add dependency on mdvl-ma-sitecopy.
+
+ -- Linux-Fan, Ma_Sys.ma <Ma_Sys.ma@web.de>  Sat, 29 Aug 2020 00:52:03 +0200
+
 mdvl-meta-mincli (1.0.4) stable; urgency=medium
 
   * Add dependency on live-build because it is going to replace remastersys
