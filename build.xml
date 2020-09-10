@@ -12,7 +12,7 @@
 <property name="mdpc.depends"
 	>mdvl-meta-always, mdvl-syssheet, mdvl-sc-im, mdvl-conf-cli,
 	mdvl-ma-sitecopy,
-	kpartx, lsyncd, htop, vim, vifm, aptitude, live-build,
+	kpartx, lsyncd, htop, vim, vifm, aptitude, live-build, borgbackup,
 	vim-runtime, exfat-utils, dosfstools, hdparm, atop, wodim, xfsprogs,
 	tmux, hwloc, tcpdump, sshfs, fuse, etherwake, mdadm, lm-sensors,
 	dmidecode, imagemagick, nfs-common, udftools, qrencode, pdf2svg,

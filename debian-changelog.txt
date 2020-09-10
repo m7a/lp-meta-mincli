@@ -1,3 +1,9 @@
+mdvl-meta-mincli (1.0.6) stable; urgency=medium
+
+  * Add dependency on borgbackup.
+
+ -- Linux-Fan, Ma_Sys.ma <Ma_Sys.ma@web.de>  Fri, 11 Sep 2020 00:26:21 +0200
+
 mdvl-meta-mincli (1.0.5) stable; urgency=medium
 
   * Add dependency on mdvl-ma-sitecopy.
