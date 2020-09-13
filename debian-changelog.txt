@@ -1,3 +1,10 @@
+mdvl-meta-mincli (1.0.9) stable; urgency=medium
+
+  * Move docker-engine to docker.io because that's what the Debian package
+    is actaully called.
+
+ -- Linux-Fan, Ma_Sys.ma <Ma_Sys.ma@web.de>  Sun, 13 Sep 2020 23:06:39 +0200
+
 mdvl-meta-mincli (1.0.8) stable; urgency=medium
 
   * Add dependency on docker-engine.
