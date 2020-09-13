@@ -12,11 +12,11 @@
 <property name="mdpc.depends"
 	>mdvl-meta-always, mdvl-syssheet, mdvl-sc-im, mdvl-conf-cli,
 	mdvl-ma-sitecopy, mdvl-jmbb, mdvl-big4, mdvl-loadmon,
-        colortest, kpartx, lsyncd, htop, vim, vifm, aptitude, live-build,
-        borgbackup, vim-runtime, exfat-utils, dosfstools, hdparm, atop, wodim,
-        xfsprogs, tmux, hwloc, tcpdump, sshfs, fuse, etherwake, mdadm,
-        lm-sensors, dmidecode, imagemagick, nfs-common, udftools, qrencode,
-        pdf2svg, atool, isc-dhcp-client, anacron, fossil, localepurge,
+	docker-engine, colortest, kpartx, lsyncd, htop, vim, vifm, aptitude,
+	live-build, borgbackup, vim-runtime, exfat-utils, dosfstools, hdparm,
+	atop, wodim, xfsprogs, tmux, hwloc, tcpdump, sshfs, fuse, etherwake,
+	mdadm, lm-sensors, dmidecode, imagemagick, nfs-common, udftools,
+	qrencode, pdf2svg, atool, isc-dhcp-client, anacron, fossil, localepurge,
         aufs-tools, powertop, cryptsetup, ntp, arp-scan, cmatrix, ncdu, dhex,
         traceroute, dnsutils, telnet, ftp, tty-clock, f3, inxi, librsvg2-bin,
         iproute2, iputils-ping | inetutils-ping</property>

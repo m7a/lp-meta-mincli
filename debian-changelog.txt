@@ -1,3 +1,9 @@
+mdvl-meta-mincli (1.0.8) stable; urgency=medium
+
+  * Add dependency on docker-engine.
+
+ -- Linux-Fan, Ma_Sys.ma <Ma_Sys.ma@web.de>  Sun, 13 Sep 2020 23:04:51 +0200
+
 mdvl-meta-mincli (1.0.7) stable; urgency=medium
 
   * Add dependency on colortest (to replace z_cmdcolors).
