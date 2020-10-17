@@ -1,3 +1,9 @@
+mdvl-meta-mincli (1.0.11) stable; urgency=medium
+
+  * Add alternative php7.4 to php7.3 in order to allow updating on Debian sid.
+
+ -- Linux-Fan, Ma_Sys.ma <Ma_Sys.ma@web.de>  Sun, 18 Oct 2020 01:29:11 +0200
+
 mdvl-meta-mincli (1.0.10) stable; urgency=medium
 
   * Switch from live-build to live-wrapper becuase it supports UEFI.
