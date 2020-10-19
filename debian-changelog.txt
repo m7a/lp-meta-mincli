@@ -1,3 +1,9 @@
+mdvl-meta-mincli (1.0.12) stable; urgency=medium
+
+  * Add dependencies on mdvl-shellscripts and mdvl-templates (newly in MDPC 2.0)
+
+ -- Linux-Fan, Ma_Sys.ma <Ma_Sys.ma@web.de>  Mon, 19 Oct 2020 22:58:30 +0200
+
 mdvl-meta-mincli (1.0.11) stable; urgency=medium
 
   * Add alternative php7.4 to php7.3 in order to allow updating on Debian sid.
