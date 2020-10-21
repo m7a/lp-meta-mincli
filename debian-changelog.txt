@@ -1,3 +1,9 @@
+mdvl-meta-mincli (1.0.13) stable; urgency=medium
+
+  * Add dependency on fio.
+
+ -- Linux-Fan, Ma_Sys.ma <Ma_Sys.ma@web.de>  Wed, 21 Oct 2020 18:29:50 +0200
+
 mdvl-meta-mincli (1.0.12) stable; urgency=medium
 
   * Add dependencies on mdvl-shellscripts and mdvl-templates (newly in MDPC 2.0)

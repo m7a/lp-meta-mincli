@@ -13,7 +13,7 @@
 	>mdvl-meta-always, mdvl-syssheet, mdvl-sc-im, mdvl-conf-cli,
 	mdvl-ma-sitecopy, mdvl-jmbb, mdvl-big4, mdvl-loadmon, mdvl-shellscripts,
         mdvl-templates,
-	docker.io, colortest, kpartx, lsyncd, htop, vim, vifm, aptitude,
+	docker.io, colortest, kpartx, lsyncd, htop, vim, vifm, aptitude, fio,
 	live-wrapper, borgbackup, vim-runtime, exfat-utils, dosfstools, hdparm,
 	atop, wodim, xfsprogs, tmux, hwloc, tcpdump, sshfs, fuse, etherwake,
 	mdadm, lm-sensors, dmidecode, imagemagick, nfs-common, udftools,
