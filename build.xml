@@ -12,16 +12,16 @@
 <property name="mdpc.depends"
 	>mdvl-meta-always, mdvl-syssheet, mdvl-sc-im, mdvl-conf-cli,
 	mdvl-ma-sitecopy, mdvl-jmbb, mdvl-big4, mdvl-loadmon, mdvl-shellscripts,
-        mdvl-templates,
+	mdvl-templates,
 	docker.io, colortest, kpartx, lsyncd, htop, vim, vifm, aptitude, fio,
 	borgbackup, vim-runtime, exfat-utils, dosfstools, hdparm,
 	atop, wodim, xfsprogs, tmux, hwloc, tcpdump, sshfs, fuse, etherwake,
 	mdadm, lm-sensors, dmidecode, imagemagick, nfs-common, udftools,
 	qrencode, pdf2svg, atool, isc-dhcp-client, anacron, fossil, localepurge,
-        powertop, cryptsetup, ntp, arp-scan, cmatrix, ncdu, w3m, lynx,
-        traceroute, dnsutils, telnet, ftp, tty-clock, f3, inxi, librsvg2-bin,
-        iproute2, iputils-ping | inetutils-ping, lighttpd, docker-compose,
-        bridge-utils</property>
+	powertop, cryptsetup, ntp | systemd-timesyncd, arp-scan, cmatrix, ncdu,
+	w3m, lynx, traceroute, dnsutils, telnet, ftp, tty-clock, f3, inxi,
+	librsvg2-bin, iproute2, iputils-ping | inetutils-ping, lighttpd,
+	docker-compose, bridge-utils</property>
 <property name="mdpc.descrs"
 	>MDVL minimal CLI installation</property>
 <property name="mdpc.descrl">
