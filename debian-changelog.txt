@@ -1,3 +1,9 @@
+mdvl-meta-mincli (1.0.20) stable; urgency=medium
+
+  * Replace lighttpd by h2o.
+
+ -- Ma_Sys.ma Linux-Fan <Ma_Sys.ma@web.de>  Sat, 20 Aug 2022 13:05:07 +0200
+
 mdvl-meta-mincli (1.0.19) stable; urgency=medium
 
   * Allow systemd-timesyncd (new Debian default?) instead of ntp.

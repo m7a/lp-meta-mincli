@@ -20,7 +20,7 @@
 	qrencode, pdf2svg, atool, isc-dhcp-client, anacron, fossil, localepurge,
 	powertop, cryptsetup, ntp | systemd-timesyncd, arp-scan, cmatrix, ncdu,
 	w3m, lynx, traceroute, dnsutils, telnet, ftp, tty-clock, f3, inxi,
-	librsvg2-bin, iproute2, iputils-ping | inetutils-ping, lighttpd,
+	librsvg2-bin, iproute2, iputils-ping | inetutils-ping, h2o,
 	docker-compose, bridge-utils</property>
 <property name="mdpc.descrs"
 	>MDVL minimal CLI installation</property>
@@ -31,9 +31,7 @@
 </property>
 
 <!-- CI INTEGRATION -->
-<target name="package_triggered" depends="package">
-	<property name="masysma.ci.trigger" value="newver"/>
-</target>
+<target name="autoci" depends="autopackage"/>
 
 <!-- CONST TPL IMPORT -->
 <property environment="env"/>
