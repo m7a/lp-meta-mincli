@@ -1,3 +1,9 @@
+mdvl-meta-mincli (1.0.21) stable; urgency=medium
+
+  * Allow exfatprogs in place of exfat-utils
+
+ -- Ma_Sys.ma Linux-Fan <info@masysma.net>  Sun, 17 Sep 2023 17:57:56 +0200
+
 mdvl-meta-mincli (1.0.20) stable; urgency=medium
 
   * Replace lighttpd by h2o.

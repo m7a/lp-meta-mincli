@@ -14,7 +14,7 @@
 	mdvl-ma-sitecopy, mdvl-jmbb, mdvl-big4, mdvl-loadmon, mdvl-shellscripts,
 	mdvl-templates,
 	docker.io, colortest, kpartx, lsyncd, htop, vim, vifm, aptitude, fio,
-	borgbackup, vim-runtime, exfat-utils, dosfstools, hdparm,
+	borgbackup, vim-runtime, exfatprogs | exfat-utils, dosfstools, hdparm,
 	atop, wodim, xfsprogs, tmux, hwloc, tcpdump, sshfs, fuse, etherwake,
 	mdadm, lm-sensors, dmidecode, imagemagick, nfs-common, udftools,
 	qrencode, pdf2svg, atool, isc-dhcp-client, anacron, fossil, localepurge,
