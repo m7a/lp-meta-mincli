@@ -20,10 +20,12 @@
 	qrencode, pdf2svg, atool, isc-dhcp-client, anacron, fossil, localepurge,
 	powertop, cryptsetup, ntp | systemd-timesyncd, arp-scan, cmatrix, ncdu,
 	w3m, lynx, traceroute, dnsutils, telnet, ftp, tty-clock, f3, inxi,
-	librsvg2-bin, iproute2, iputils-ping | inetutils-ping, h2o,
+	librsvg2-bin, iproute2, iputils-ping | inetutils-ping,
 	docker-compose, bridge-utils</property>
 <property name="mdpc.descrs"
 	>MDVL minimal CLI installation</property>
+<!-- dropped from Debian 13/testing see https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1103733 -->
+<property name="mdpc.recommends">h2o</property>
 <property name="mdpc.descrl">
  This package provides an MDVL installation suitable for commandline-only
  usage. This is intersting for minimal interactive Docker containers or

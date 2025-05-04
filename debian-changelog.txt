@@ -1,3 +1,9 @@
+mdvl-meta-mincli (1.0.22) stable; urgency=medium
+
+  * Remove hard dependency on h2o since it is dropped from Debian testing
+
+ -- Ma_Sys.ma Linux-Fan <info@masysma.net>  Sun, 04 May 2025 15:53:57 +0200
+
 mdvl-meta-mincli (1.0.21) stable; urgency=medium
 
   * Allow exfatprogs in place of exfat-utils
